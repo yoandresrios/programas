@@ -1,0 +1,44 @@
+[
+ {
+  "id": "musica-a-apple-music",
+  "nombre": "Música a Apple Music",
+  "abre": "musica_a_apple_music.pyw",
+  "frase": "Sueltas una canción tuya y aparece en tu Apple Music con título, artista y portada.",
+  "prueba": "--autoprueba"
+ },
+ {
+  "id": "capturas-a-pdf",
+  "nombre": "Capturas a PDF",
+  "abre": "capturas_a_pdf.pyw",
+  "frase": "Junta tus capturas, píntalas, recórtalas y salen en un solo PDF.",
+  "prueba": ""
+ },
+ {
+  "id": "todo-a-pdf",
+  "nombre": "Todo a PDF",
+  "abre": "todo_a_pdf.pyw",
+  "frase": "Convierte Word, PowerPoint, Excel, imágenes y código a PDF.",
+  "prueba": "--autoprueba"
+ },
+ {
+  "id": "grabador-de-pantalla",
+  "nombre": "Grabador de Pantalla",
+  "abre": "grabador.pyw",
+  "frase": "Graba, pausa y sigue con un atajo. Todo sale en un solo MP4.",
+  "prueba": "--autoprueba"
+ },
+ {
+  "id": "ocultador-de-apps",
+  "nombre": "Ocultador de Apps",
+  "abre": "ocultador.pyw",
+  "frase": "Esconde las apps que elijas de la barra de tareas. Siguen abiertas.",
+  "prueba": "--autoprueba"
+ },
+ {
+  "id": "caja-negra",
+  "nombre": "Caja negra",
+  "abre": "caja_negra.py",
+  "frase": "Graba qué hace tu PC para saber por qué se trabó. Solo observa: no cierra nada.",
+  "prueba": "ahora"
+ }
+]
