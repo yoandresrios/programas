@@ -405,7 +405,7 @@ def crash():
     xml = subprocess.run(["wevtutil", "qe", "System", "/q:*[System[(EventID=41)]]", "/c:3", "/rd:true", "/f:xml"],
                          capture_output=True, text=True, encoding="utf-8", errors="replace", creationflags=0x08000000).stdout
     fechas = re.findall(r"SystemTime=['\"]([^'\"]+)", xml)
-    if not fechas:      # 2026-11-27: en una PC sin reinicios de golpe (la laptop) se quedaba callada
+    if not fechas:    
         print("Ningún reinicio de golpe registrado en Windows (evento 41): esta PC no se ha apagado sin cerrar bien.")
     for x in fechas:
         cuando = datetime.fromisoformat(x[:19] + "+00:00").astimezone().replace(tzinfo=None)
